@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen de Derivadas - Nivel Medio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Panel de Bienvenida -->
+        <div id="welcomePanel">
+            <h1>🧮 Examen de Derivadas</h1>
+            <p>¡Bienvenido al examen de derivadas de nivel medio!</p>
+            
+            <div class="instructions">
+                <h3>📋 Instrucciones del Examen</h3>
+                <ul>
+                    <li>El examen consta de 10 preguntas de opción múltiple</li>
+                    <li>Tienes <strong>7 minutos</strong> para completar el examen</li>
+                    <li>Selecciona la respuesta correcta para cada derivada</li>
+                    <li>El sistema te proporcionará retroalimentación inmediata</li>
+                    <li>Se evaluarán conceptos de derivadas básicas y reglas de derivación</li>
+                </ul>
+            </div>
+            
+            <button class="btn" onclick="startExam()">Iniciar Examen</button>
+        </div>
+
+        <!-- Panel de Examen -->
+        <div id="examPanel">
+            <div id="examHeader">
+                <h2>Examen de Derivadas</h2>
+                <div id="timer">Tiempo: 07:00</div>
+            </div>
+            
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress" id="progressBar" style="width: 0%"></div>
+                </div>
+            </div>
+            
+            <div id="questionsContainer">
+                <!-- Las preguntas se generarán dinámicamente -->
+            </div>
+            
+            <div class="navigation">
+                <button class="btn" onclick="previousQuestion()">Anterior</button>
+                <button class="btn submit-btn" onclick="submitExam()">Finalizar Examen</button>
+                <button class="btn" onclick="nextQuestion()">Siguiente</button>
+            </div>
+        </div>
+
+        <!-- Panel de Resultados -->
+        <div id="resultsPanel">
+            <h2>🎉 Resultados del Examen</h2>
+            <div id="score">0/10</div>
+            <div id="feedback">¡Buen trabajo!</div>
+            <div id="detailedResults"></div>
+            <button class="btn" onclick="restartExam()">Reiniciar Examen</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+    
+</body>
+</html>
